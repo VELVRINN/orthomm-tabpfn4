@@ -1,5 +1,7 @@
 # Door 24 Documentary Walkthrough Script — `OrthoMM-TabPFN` (Speaker: `Ryan`)
 
+- **Live Walkthrough Video:** https://youtu.be/NrQO1YdOuw0
+- **Public Repository:** https://github.com/VELVRINN/orthomm-tabpfn4
 - **Voice:** `Qwen3-TTS-12Hz-1.7B-CustomVoice` (`Ryan`)
 - **Instruct:** `Calm, warm, confident male tech explainer speaking at a steady unhurried pace with natural pauses, clear articulation, and friendly energy.`
 - **Total Spoken Words:** `428` words across `13` chunks (`7` beats)

@@ -32,7 +32,9 @@ Build **OrthoMM-TabPFN**: a universal, leak-free orthogonal multimodal compressi
   - Staged clean local git repo on `main` (NO remote / NO push yet) and verified a zero-key fresh clone in `/tmp/orthomm_clone_test` passes `OMP_NUM_THREADS=1 make verify`.
 
 ## In progress
-- Phase 3 complete and locally committed on `main` — paused cleanly before adding a GitHub remote or running `git push`.
+- **COMPLETE & PUBLISHED (Door 24 Submitted):**
+  - Public GitHub Repository: https://github.com/VELVRINN/orthomm-tabpfn4
+  - Walkthrough Video (YouTube): https://youtu.be/NrQO1YdOuw0
 
 ## Decisions
 - Use deterministic pure NumPy/SciPy/scikit-learn implementations in `orthomm/` with exact `N_test=1` batch invariance.
@@ -42,4 +44,4 @@ Build **OrthoMM-TabPFN**: a universal, leak-free orthogonal multimodal compressi
 - None.
 
 ## Next step
-- Wait for user to upload `exports/orthomm_tabpfn_door24.mp4` + `assets/thumbnail_door24.png` to YouTube and provide the live YouTube URL + target GitHub repo URL to embed and push `main`.
+- Door 24 (`OrthoMM-TabPFN`) is live and verified — ready for Advent of TabPFN-4 judging.

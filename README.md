@@ -4,7 +4,14 @@
 >
 > *Built with PriorLabs-TabPFN · Zero-Key Offline Reproduction · 57 Datasets · 388 Audited Hosted TabPFN-4 Calls*
 
-> **Walkthrough Video (Coming Next — Phase 3 Studio Render):** `[PLACEHOLDER — 3:10 Studio Walkthrough Video & Thumbnail Banner will be linked here before public push]`
+<p align="center">
+  <a href="https://youtu.be/NrQO1YdOuw0">
+    <img src="assets/thumbnail_door24.png" alt="Watch OrthoMM-TabPFN Door 24 Walkthrough Video on YouTube" width="960" />
+  </a>
+</p>
+
+- **Walkthrough Video (YouTube):** https://youtu.be/NrQO1YdOuw0
+- **Public Repository:** https://github.com/VELVRINN/orthomm-tabpfn4
 
 <p align="center">
   <img src="assets/clips/holly_what_tabpfn_sees.gif" alt="Holly's Sorting Room — What TabPFN-4 Actually Sees (3 Rescues + 1 Honest Failure)" width="960" />
@@ -164,6 +171,7 @@ Every single hosted API call was preflight-quoted via `estimate_cost(..., model_
 Fresh clones require **zero API keys, zero GPUs, and zero raw dataset downloads** to verify every math proof, inspect all 6 figures, and launch **Holly's Sorting Room**:
 
 ```bash
+git clone https://github.com/VELVRINN/orthomm-tabpfn4.git && cd orthomm-tabpfn4
 pip install -r requirements.txt
 OMP_NUM_THREADS=1 make verify      # Runs secret audit, py_compile, math/phase1/phase2 tests & headless Streamlit AppTest
 OMP_NUM_THREADS=1 make dashboard   # Launches Holly's Sorting Room (4-tab interactive dashboard on localhost:8501)
