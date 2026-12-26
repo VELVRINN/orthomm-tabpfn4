@@ -1,0 +1,40 @@
+# Secrets & local configs
+.env
+*.env
+.env.*
+*secret*
+*token*
+!results/eval/token_ledger.jsonl
+!results/eval/phase0_token_preflight.json
+*api_key*
+kaggle.json
+*.textClipping
+
+# Raw benchmark data, caches & archives (never commit)
+data/
+data/raw/
+data/hf_cache/
+data/multabench_cache/
+data/strable_cache/
+results/cache/
+.cache/
+
+# Media exports (walkthrough MP4/WAV & temporary render scratch)
+exports/*.mp4
+exports/*.wav
+exports/*.tgz
+exports/tts_*
+exports/audio_*
+exports/render_tmp*
+exports/*preview*
+
+# Python / OS caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+._*
+Thumbs.db

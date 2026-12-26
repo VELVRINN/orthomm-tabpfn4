@@ -1,0 +1,442 @@
+{
+  "encoders": {
+    "dinov2": "facebook/dinov2-with-registers-base",
+    "siglip": "google/siglip-base-patch16-224",
+    "text": "BAAI/bge-small-en-v1.5",
+    "vlm": "Qwen/Qwen3-VL-4B-Instruct"
+  },
+  "api_tokens_spent": 0,
+  "dual_vision_complementarity_5": [
+    {
+      "id": "REG_IMAGE_KHAADI_CLOTHES",
+      "modality": "image-text",
+      "task": "regression",
+      "metric": "root_mean_squared_error",
+      "n_train": 266,
+      "n_test": 134,
+      "dino_rows_per_sec": 37.4,
+      "siglip_rows_per_sec": 45.9,
+      "L0_score": -4194.57797,
+      "DINOv2_score": -1985.66262,
+      "SigLIP_score": -1962.97249,
+      "L5_Dual_score": -1367.96572,
+      "L0_err": 4194.57797,
+      "DINOv2_err": 1985.66262,
+      "SigLIP_err": 1962.97249,
+      "L5_Dual_err": 1367.96572,
+      "placeholder_frac": 0.0,
+      "wall_sec": 34.0
+    },
+    {
+      "id": "REG_IMAGE_MANGO_MASS",
+      "modality": "image",
+      "task": "regression",
+      "metric": "root_mean_squared_error",
+      "n_train": 364,
+      "n_test": 182,
+      "dino_rows_per_sec": 161.0,
+      "siglip_rows_per_sec": 204.3,
+      "L0_score": -0.0787,
+      "DINOv2_score": -0.04341,
+      "SigLIP_score": -0.0462,
+      "L5_Dual_score": -0.03986,
+      "L0_err": 0.0787,
+      "DINOv2_err": 0.04341,
+      "SigLIP_err": 0.0462,
+      "L5_Dual_err": 0.03986,
+      "placeholder_frac": 0.0,
+      "wall_sec": 18.2
+    },
+    {
+      "id": "MUL_IMAGE_FLOWER_BOUQUETS",
+      "modality": "image-text",
+      "task": "multiclass",
+      "metric": "log_loss",
+      "n_train": 400,
+      "n_test": 200,
+      "dino_rows_per_sec": 105.1,
+      "siglip_rows_per_sec": 90.2,
+      "L0_score": -1.55313,
+      "DINOv2_score": -1.43949,
+      "SigLIP_score": -1.40629,
+      "L5_Dual_score": -1.37295,
+      "L0_err": 1.55313,
+      "DINOv2_err": 1.43949,
+      "SigLIP_err": 1.40629,
+      "L5_Dual_err": 1.37295,
+      "placeholder_frac": 0.0325,
+      "wall_sec": 44.3
+    },
+    {
+      "id": "REG_IMAGE_AMAZON_BEST_SELLER",
+      "modality": "image",
+      "task": "regression",
+      "metric": "root_mean_squared_error",
+      "n_train": 2325,
+      "n_test": 1163,
+      "dino_rows_per_sec": 145.2,
+      "siglip_rows_per_sec": 168.0,
+      "L0_score": -0.97226,
+      "DINOv2_score": -0.64744,
+      "SigLIP_score": -0.5393,
+      "L5_Dual_score": -0.56203,
+      "L0_err": 0.97226,
+      "DINOv2_err": 0.64744,
+      "SigLIP_err": 0.5393,
+      "L5_Dual_err": 0.56203,
+      "placeholder_frac": 0.0059,
+      "wall_sec": 105.2
+    },
+    {
+      "id": "MUL_IMAGE_PETFINDER",
+      "modality": "image-text",
+      "task": "multiclass",
+      "metric": "log_loss",
+      "n_train": 9768,
+      "n_test": 4884,
+      "dino_rows_per_sec": 146.4,
+      "siglip_rows_per_sec": 139.8,
+      "L0_score": -1.60509,
+      "DINOv2_score": -1.25495,
+      "SigLIP_score": -1.28708,
+      "L5_Dual_score": -1.25224,
+      "L0_err": 1.60509,
+      "DINOv2_err": 1.25495,
+      "SigLIP_err": 1.28708,
+      "L5_Dual_err": 1.25224,
+      "placeholder_frac": 0.002,
+      "wall_sec": 638.0
+    }
+  ],
+  "vlm_l6_compact_3": [
+    {
+      "id": "REG_IMAGE_KHAADI_CLOTHES",
+      "vlm_model": "Qwen/Qwen3-VL-4B-Instruct",
+      "n_rows_extracted": 400,
+      "extract_sec": 598.3,
+      "schema": [
+        {
+          "name": "visual_complexity",
+          "type": "numeric_1_5"
+        },
+        {
+          "name": "background_type",
+          "type": "enum",
+          "values": [
+            "studio",
+            "outdoor",
+            "cluttered",
+            "unknown"
+          ]
+        },
+        {
+          "name": "item_count_est",
+          "type": "numeric_1_5"
+        }
+      ],
+      "metric": "root_mean_squared_error",
+      "L5_Dual_score": -1367.96572,
+      "L6_VLM_score": -1335.04135,
+      "delta_L6_minus_L5": 32.92437
+    },
+    {
+      "id": "REG_IMAGE_MANGO_MASS",
+      "vlm_model": "Qwen/Qwen3-VL-4B-Instruct",
+      "n_rows_extracted": 546,
+      "extract_sec": 780.4,
+      "schema": [
+        {
+          "name": "visual_complexity",
+          "type": "numeric_1_5"
+        },
+        {
+          "name": "background_type",
+          "type": "enum",
+          "values": [
+            "studio",
+            "outdoor",
+            "cluttered",
+            "unknown"
+          ]
+        },
+        {
+          "name": "item_count_est",
+          "type": "numeric_1_5"
+        }
+      ],
+      "metric": "root_mean_squared_error",
+      "L5_Dual_score": -0.03986,
+      "L6_VLM_score": -0.03995,
+      "delta_L6_minus_L5": -8e-05
+    },
+    {
+      "id": "MUL_IMAGE_FLOWER_BOUQUETS",
+      "vlm_model": "Qwen/Qwen3-VL-4B-Instruct",
+      "n_rows_extracted": 600,
+      "extract_sec": 883.7,
+      "schema": [
+        {
+          "name": "visual_complexity",
+          "type": "numeric_1_5"
+        },
+        {
+          "name": "background_type",
+          "type": "enum",
+          "values": [
+            "studio",
+            "outdoor",
+            "cluttered",
+            "unknown"
+          ]
+        },
+        {
+          "name": "item_count_est",
+          "type": "numeric_1_5"
+        }
+      ],
+      "metric": "log_loss",
+      "L5_Dual_score": -1.37295,
+      "L6_VLM_score": -1.37552,
+      "delta_L6_minus_L5": -0.00257
+    }
+  ],
+  "forensic_cards_10": [
+    {
+      "card_id": 1,
+      "filename": "card_01_rescue_mul_image_petfinder_r967.png",
+      "kind": "rescue",
+      "dataset": "MUL_IMAGE_PETFINDER",
+      "test_idx": 967,
+      "delta_i": 4.6733,
+      "flip_headline": "True=c7 | p(y) 0.00 -> 0.43",
+      "layer1_summary": "log(p5/p0)=+4.673 (pred 0 -> 7)",
+      "layer2_modality_attribution": {
+        "Tabular": -0.3127,
+        "Img-DINOv2": 0.3065,
+        "Img-SigLIP": -0.036,
+        "Text-FWL": 0.4491,
+        "LOO-kNN": 0.1193,
+        "Cross-Modal": 0.1421
+      },
+      "layer3_l0_neighbors": "c=0, c=0, c=0",
+      "layer3_l5_neighbors": "c=7, c=7, c=7",
+      "layer4_note": "Top phrase: \"please adopt a Poodle instead Only strictly dog food\" (d=-0.065)",
+      "z_align_str": "-0.33",
+      "s_max": 0.7861,
+      "png_bytes": 90631
+    },
+    {
+      "card_id": 2,
+      "filename": "card_02_failure_mul_image_petfinder_r4571.png",
+      "kind": "failure",
+      "dataset": "MUL_IMAGE_PETFINDER",
+      "test_idx": 4571,
+      "delta_i": -5.3103,
+      "flip_headline": "True=c6 | p(y) 0.17 -> 0.00",
+      "layer1_summary": "log(p5/p0)=-5.310 (pred 5 -> 1)",
+      "layer2_modality_attribution": {
+        "Tabular": -0.5518,
+        "Img-DINOv2": -0.3248,
+        "Img-SigLIP": -0.09,
+        "Text-FWL": -0.0874,
+        "LOO-kNN": 0.0302,
+        "Cross-Modal": -0.0663
+      },
+      "layer3_l0_neighbors": "c=1, c=2, c=6",
+      "layer3_l5_neighbors": "c=0, c=0, c=0",
+      "layer4_note": "Top phrase: \"Luna And Ariel Golden Retriever Labrador Retriever Three pups \" (d=+0.059)",
+      "z_align_str": "-0.00",
+      "s_max": 0.725,
+      "png_bytes": 90626
+    },
+    {
+      "card_id": 3,
+      "filename": "card_03_rescue_mul_image_flower_bouquets_r73.png",
+      "kind": "rescue",
+      "dataset": "MUL_IMAGE_FLOWER_BOUQUETS",
+      "test_idx": 73,
+      "delta_i": 1.0584,
+      "flip_headline": "True=c0 | p(y) 0.27 -> 0.79",
+      "layer1_summary": "log(p5/p0)=+1.058 (pred 0 -> 0)",
+      "layer2_modality_attribution": {
+        "Tabular": -0.0398,
+        "Img-DINOv2": -0.0185,
+        "Img-SigLIP": -0.038,
+        "Text-FWL": 0.0198,
+        "LOO-kNN": -0.018,
+        "Cross-Modal": -0.0304
+      },
+      "layer3_l0_neighbors": "c=0, c=3, c=3",
+      "layer3_l5_neighbors": "c=0, c=0, c=0",
+      "layer4_note": "Top phrase: \"\u0427\u0443\u0434\u0435\u0441\u043d\u0430\u044f \u043f\u043e\u0440\u0430 \ud83d\udc9d\u0411\u0443\u043a\u0435\u0442 \u0431\u0435\u043b\u044b\u0445 \u043a\u0443\u0441\u0442\u043e\u0432\u044b\u0445 \u0445\u0440\u0438\u0437\u0430\u043d\u0442\u0435\u043c\" (d=+1.000)",
+      "z_align_str": "+2.04",
+      "s_max": 0.8584,
+      "png_bytes": 94726
+    },
+    {
+      "card_id": 4,
+      "filename": "card_04_failure_mul_image_flower_bouquets_r22.png",
+      "kind": "failure",
+      "dataset": "MUL_IMAGE_FLOWER_BOUQUETS",
+      "test_idx": 22,
+      "delta_i": -2.2465,
+      "flip_headline": "True=c4 | p(y) 0.26 -> 0.03",
+      "layer1_summary": "log(p5/p0)=-2.246 (pred 0 -> 0)",
+      "layer2_modality_attribution": {
+        "Tabular": -0.0877,
+        "Img-DINOv2": 0.0428,
+        "Img-SigLIP": -0.3229,
+        "Text-FWL": -0.1564,
+        "LOO-kNN": 0.1797,
+        "Cross-Modal": 0.1541
+      },
+      "layer3_l0_neighbors": "c=0, c=2, c=2",
+      "layer3_l5_neighbors": "c=0, c=2, c=1",
+      "layer4_note": "Top phrase: \"25 Red premium Roses 60cm\" (d=+1.000)",
+      "z_align_str": "+0.46",
+      "s_max": 0.8219,
+      "png_bytes": 91352
+    },
+    {
+      "card_id": 5,
+      "filename": "card_05_rescue_reg_image_khaadi_clothes_r50.png",
+      "kind": "rescue",
+      "dataset": "REG_IMAGE_KHAADI_CLOTHES",
+      "test_idx": 50,
+      "delta_i": 21947.0785,
+      "flip_headline": "True=29990.0 | L0=5516.4 -> L5=27463.5",
+      "layer1_summary": "|err| 24473.56 -> 2526.48 (delta=+21947.08)",
+      "layer2_modality_attribution": {
+        "Tabular": 6664.5773,
+        "Img-DINOv2": 252.2035,
+        "Img-SigLIP": 165.9884,
+        "Text-FWL": 3.041,
+        "LOO-kNN": 7755.4305,
+        "Cross-Modal": -95.9013
+      },
+      "layer3_l0_neighbors": "y=3190.0, y=4190.0, y=6990.0",
+      "layer3_l5_neighbors": "y=39990.0, y=24990.0, y=27990.0",
+      "layer4_note": "Top phrase: \"Yarn Dyed Embroidered\" (d=+5417.936)",
+      "z_align_str": "+0.45",
+      "s_max": 0.572,
+      "png_bytes": 93080
+    },
+    {
+      "card_id": 6,
+      "filename": "card_06_failure_reg_image_khaadi_clothes_r61.png",
+      "kind": "failure",
+      "dataset": "REG_IMAGE_KHAADI_CLOTHES",
+      "test_idx": 61,
+      "delta_i": -3847.2706,
+      "flip_headline": "True=6990.0 | L0=8443.6 -> L5=12290.9",
+      "layer1_summary": "|err| 1453.59 -> 5300.86 (delta=-3847.27)",
+      "layer2_modality_attribution": {
+        "Tabular": -2556.013,
+        "Img-DINOv2": 433.6555,
+        "Img-SigLIP": -2450.6414,
+        "Text-FWL": -1979.9051,
+        "LOO-kNN": 1224.8075,
+        "Cross-Modal": 1454.2026
+      },
+      "layer3_l0_neighbors": "y=6490.0, y=2890.0, y=3990.0",
+      "layer3_l5_neighbors": "y=6490.0, y=7490.0, y=6990.0",
+      "layer4_note": "Top phrase: \"Viscose Oak Silk\" (d=+7239.404)",
+      "z_align_str": "+0.06",
+      "s_max": 0.6015,
+      "png_bytes": 104710
+    },
+    {
+      "card_id": 7,
+      "filename": "card_07_rescue_reg_image_mango_mass_r30.png",
+      "kind": "rescue",
+      "dataset": "REG_IMAGE_MANGO_MASS",
+      "test_idx": 30,
+      "delta_i": 0.1589,
+      "flip_headline": "True=0.3 | L0=0.5 -> L5=0.4",
+      "layer1_summary": "|err| 0.22 -> 0.06 (delta=+0.16)",
+      "layer2_modality_attribution": {
+        "Tabular": 0.0067,
+        "Img-DINOv2": 0.0134,
+        "Img-SigLIP": 0.0074,
+        "LOO-kNN": 0.0044,
+        "Cross-Modal": -0.002
+      },
+      "layer3_l0_neighbors": "y=0.5, y=0.5, y=0.5",
+      "layer3_l5_neighbors": "y=0.3, y=0.5, y=0.5",
+      "layer4_note": "Image-only table (visual DINOv2+SigLIP cue drives flip)",
+      "z_align_str": "n/a (image-only)",
+      "s_max": 0.6713,
+      "png_bytes": 68204
+    },
+    {
+      "card_id": 8,
+      "filename": "card_08_rescue_reg_image_mango_mass_r33.png",
+      "kind": "rescue",
+      "dataset": "REG_IMAGE_MANGO_MASS",
+      "test_idx": 33,
+      "delta_i": 0.1588,
+      "flip_headline": "True=0.3 | L0=0.5 -> L5=0.4",
+      "layer1_summary": "|err| 0.22 -> 0.06 (delta=+0.16)",
+      "layer2_modality_attribution": {
+        "Tabular": 0.0029,
+        "Img-DINOv2": 0.0056,
+        "Img-SigLIP": 0.0174,
+        "LOO-kNN": -0.0027,
+        "Cross-Modal": -0.002
+      },
+      "layer3_l0_neighbors": "y=0.5, y=0.5, y=0.5",
+      "layer3_l5_neighbors": "y=0.3, y=0.3, y=0.5",
+      "layer4_note": "Image-only table (visual DINOv2+SigLIP cue drives flip)",
+      "z_align_str": "n/a (image-only)",
+      "s_max": 0.7533,
+      "png_bytes": 64403
+    },
+    {
+      "card_id": 9,
+      "filename": "card_09_rescue_reg_image_amazon_best_seller_r549.png",
+      "kind": "rescue",
+      "dataset": "REG_IMAGE_AMAZON_BEST_SELLER",
+      "test_idx": 549,
+      "delta_i": 3.4463,
+      "flip_headline": "True=6.7 | L0=3.0 -> L5=6.5",
+      "layer1_summary": "|err| 3.68 -> 0.23 (delta=+3.45)",
+      "layer2_modality_attribution": {
+        "Tabular": 0.1302,
+        "Img-DINOv2": 0.0277,
+        "Img-SigLIP": 0.195,
+        "LOO-kNN": 0.4546,
+        "Cross-Modal": 0.0055
+      },
+      "layer3_l0_neighbors": "y=3.4, y=2.4, y=3.7",
+      "layer3_l5_neighbors": "y=5.7, y=7.0, y=5.7",
+      "layer4_note": "Image-only table (visual DINOv2+SigLIP cue drives flip)",
+      "z_align_str": "n/a (image-only)",
+      "s_max": 0.5243,
+      "png_bytes": 84216
+    },
+    {
+      "card_id": 10,
+      "filename": "card_10_failure_reg_image_amazon_best_seller_r205.png",
+      "kind": "failure",
+      "dataset": "REG_IMAGE_AMAZON_BEST_SELLER",
+      "test_idx": 205,
+      "delta_i": -1.3957,
+      "flip_headline": "True=3.6 | L0=3.1 -> L5=1.7",
+      "layer1_summary": "|err| 0.52 -> 1.91 (delta=-1.40)",
+      "layer2_modality_attribution": {
+        "Tabular": 0.4181,
+        "Img-DINOv2": -0.807,
+        "Img-SigLIP": -0.5621,
+        "LOO-kNN": -1.0981,
+        "Cross-Modal": 0.0795
+      },
+      "layer3_l0_neighbors": "y=2.7, y=3.7, y=2.7",
+      "layer3_l5_neighbors": "y=0.0, y=2.9, y=0.0",
+      "layer4_note": "Image-only table (visual DINOv2+SigLIP cue drives flip)",
+      "z_align_str": "n/a (image-only)",
+      "s_max": 0.6135,
+      "png_bytes": 73105
+    }
+  ],
+  "total_wall_sec": 3381.4
+}
